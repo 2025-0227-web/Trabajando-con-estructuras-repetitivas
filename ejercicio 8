@@ -1,0 +1,9 @@
+#Escribe un programa que imprima la serie de Fibonacci hasta el enésimo término, donde el valor de n lo ingresa el usuario, utilizando un bucle for.
+if __name__ == "__main__":
+    n = int(input("Por favor, ingresa el número de términos de la serie de Fibonacci que deseas ver: "))
+    
+    a, b = 0, 1
+    print("Serie de Fibonacci:")
+    for _ in range(n):
+        print(a)
+        a, b = b, a + b

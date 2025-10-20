@@ -1,0 +1,15 @@
+#Escribe un programa que pida al usuario un número entero positivo. El programa debe contar cuántos dígitos tiene el número utilizando un bucle while.
+if __name__ == "__main__":
+    numero = int(input("Por favor, ingresa un número entero positivo: "))
+    
+    if numero < 0:
+        print("El número ingresado no es positivo.")
+    else:
+        contador_digitos = 0
+        numero_temp = numero
+        
+        while numero_temp > 0:
+            numero_temp //= 10
+            contador_digitos += 1
+        
+        print(f"El número {numero} tiene {contador_digitos} dígitos.")

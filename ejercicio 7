@@ -1,0 +1,12 @@
+#Escribe un programa que pida al usuario un número entero positivo y luego imprima todos los números impares desde 1 hasta el número ingresado utilizando un bucle while.
+if __name__ == "__main__":
+    numero = int(input("Por favor, ingresa un número entero positivo: "))
+    
+    if numero <= 0:
+        print("El número ingresado no es positivo.")
+    else:
+        contador = 1
+        while contador <= numero:
+            if contador % 2 != 0:
+                print(contador)
+            contador += 1

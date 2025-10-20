@@ -1,0 +1,8 @@
+#Escribe un programa que pida al usuario un número entero y luego imprima todos los números desde ese número hasta el 0 en orden descendente utilizando un bucle while.
+if __name__ == "__main__":
+    numero = int(input("Por favor, ingresa un número entero: "))
+    
+    contador = numero
+    while contador >= 0:
+        print(contador)
+        contador -= 1

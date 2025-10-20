@@ -1,0 +1,13 @@
+#Escribe un programa que pida al usuario un número y luego calcule su factorial utilizando un bucle while. El factorial de un número n es el producto de todos los números enteros desde 1 hasta n.
+if __name__ == "__main__":
+    numero = int(input("Por favor, ingresa un número entero no negativo para calcular su factorial: "))
+    
+    if numero < 0:
+        print("El número ingresado no es válido. Por favor, ingresa un número entero no negativo.")
+    else:
+        factorial = 1
+        contador = 1
+        while contador <= numero:
+            factorial *= contador
+            contador += 1
+        print(f"El factorial de {numero} es: {factorial}")
